@@ -1,0 +1,11 @@
+== External Characteristics (of interest to stakeholders)
+*Usability
+*Efficiency
+*Reliability
+*Maintainability
+*Reusability
+
+== Internal Characteristics (impact maintainability and reliability)
+*Comments
+*Code Complexity: Nesting depth, branches, complex programming
+*Modularity	
