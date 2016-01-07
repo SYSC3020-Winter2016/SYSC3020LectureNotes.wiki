@@ -1,0 +1,156 @@
+Welcome to the SYSC3020 Lecture Notes for winter 2016!
+
+= Preview: What? Why? How? =
+
+What is Software Engineering? 
+* [[Definitions]]
+* Purpose: Improve [[Software Quality|quality]], lower costs
+* [[Activities Involved]]
+
+Why do we need it? 
+* Pressure on quality and costs.
+* High [[Complexity of Software Engineering | Complexity]] of modern systems 
+* Large development teams need to be coordinated
+* [[SE Failures]]
+
+How does it address the problem?
+* [[Software Engineering Principles| Principles]]
+* [[Software Engineering Processes | Processes]]
+* [[Software Engineering Tools |Tools]]
+
+= Requirements Elicitation =
+
+== What are requirements? ==
+
+[Dutoit] A [[Requirements|requirement]] is a feature that the system must have or a constraint that it must satisfy to be accepted by the customer.
+
+We distinguish [[Functional requirements|functional]] and [[Non-functional Requirements|non-functional]] requirements.
+
+== Why do we need requirement specifications ? ==
+
+The requirement specifications define what needs to be implemented, and serve as a (formal or informal) contract between the customer and the development team. Many [[SE Failures|software engineering failures]] come from poorly defined requirements (imprecise, incomplete, or plain wrong).
+
+== The requirements elicitation process ==
+
+The first phase is the [[Requirements Elicitation|elicitation]] process with the customer (and other stakeholders), and the second phase is the [[Requirements Analysis|analysis]] phase, where these requirements are formalized in a [[Software Requirements Document|technical document]].
+
+In practice, elicitation and analysis are done jointly. However, the elicitation model (called the system specification) is for the customer whereas the analysis model is intended for the developer.
+
+== Use Cases ==
+
+One functional specification of a software system is usually described as a [[Use Case|Use Case]]. A combination of use cases describe the whole of the software system's functional specification.
+The use cases and their relationships are summarized in a [[Use Case Diagram | UML use case diagram]], and use case descriptions follow a set [[Use Case Description Guidelines | guidelines]].
+
+= Object-oriented Analysis =
+
+[[Requirements Analysis| Object-oriented analysis]] aims to produce an analysis [[model]] of the system, which is correct, complete, consistent, and verifiable. This model refines and details the use case model, and will also go into the [[Software Requirements Document| requirements analysis document]].
+
+The analysis model consists of the functional model, the [[Requirements Analysis|static (object) model]], and the [[dynamic model]].
+
+Formalizing the [[Requirements|requirements]] into a model forces the developer (or analyst) to identify and resolve difficult issues early on.
+
+== Objects and Associations ==
+
+* The Object Model is a model of the problem domain, describing the concepts of the domain and their relationships
+* Relationships between concepts are described by [[Associations|associations]], which include simple association, composition, generalization
+* The object model is represented in by a [[UML| UML class diagram]]
+* The main heuristics to identify the relevant classes and associations are based on [[Text Analysis Methods |text analysis]] (Abbott).
+
+== Dynamic Model ==
+
+* Once objects have been specified, complex behavior (use cases or parts of use cases) can be specified using dynamic models, in particular finite state machines
+* In [[UML]], these translate as statechart diagrams.
+* The interaction between objects can also be represented by [[UML| UML sequence diagrams]].
+
+== Entity, Boundary, and Control Objects ==
+
+* The concepts in the object model can be divided between [[Entity, Boundary, Control|entity, control, and control objects]]
+* This [[taxonomy]] provides a method to design the system from the object model. [Method by Ivar Jacobson].
+* Objects of each type can be identified using [[Entity, Boundary, Control|heuristics]] based on the text of the requirements description.
+ 
+= System Design =
+
+== Subsystem decomposition ==
+
+Complex systems must be decomposed into subsystems:
+* Reduce complexity by separating concerns
+** The [[System Architecture|system architecture]] refers to this decomposition and the relationships between the subsystems.
+** In a modular system, the subsystems should be [[Coupling and Cohesion|decoupled]] (from each other) and highly [[Coupling and Cohesion|cohesive]] (internally).
+* [[Version Control|Allow multiple teams to work concurrently]]
+* [[Software Reuse|Reuse existing components]]
+
+
+
+== Hardware / Software mapping ==
+
+Large systems are often distributed across multiple platforms /processors. The [[Process Architecture | process architecture]] has a strong impact on system complexity and performance
+
+== Persistent Data Management ==
+* Persistent data outlives a single execution of a system
+* Persistent data can be stored in flat files or in database management systems
+* This choice is based on performance, the complexity of queries (data retrieval and update tasks), cost and administration capabilities
+
+The main choices are:
+* Flat files
+* [[Relational databases]] (SQL)
+* [[NoSQL databases]]: key-value stores, document databases, graph databases...
+
+== Access Control ==
+All users may not access all the functionality of a system. Access control must be [[Access Control Policies|configurable]] (not hard-coded) and secure, using [[cryptography]] to prevent unauthorized access.
+
+== Global Control Flow ==
+
+The global control flow of the system may be:
+* Procedure-driven control
+* Event-driven control
+* Threads
+
+== Boundary Conditions ==
+
+The boundary conditions are the system startup, shutdown, and exception handling. These require special consideration, in particular with respect to data storage.
+
+== Software reuse ==
+
+One of the important decisions of the design stage is the [[Software Reuse| reuse of software]].
+
+= Software Design Patterns =
+
+A few important design patterns:
+* [[Observer Design Pattern|Observer]]
+* [[Adapter Design Pattern|Adapter]]
+* [[Strategy Design Pattern|Strategy]]
+* [[Factory Method Pattern|Factory]]
+* [[Facade Design Pattern|Facade]]
+* [[Singleton Design Pattern|Singleton]]
+* [[Composite Design Pattern|Composite]]
+
+= Verification and Validation =
+
+Validation is about making sure we're building the //right// program, i.e. that it complies with the requirements, both functional and non-functional. 
+
+Verification is about making sure we're building it //well//: verifying that our work products meet quality standards: 
+* UML diagrams must be correct and consistent
+* The code must be well documented, and must not crash (e.g. null pointer exceptions, segmentation faults...)
+* The tests must be high quality (see: [[Verifying Tests]])
+
+== Functional Testing ==
+Does the program do what it is supposed to do? Can we prove it?
+Functional tests are validation: testing against specification. This is primarily done by [[Black-box Testing|black-box testing]] techniques.
+
+[White-box testing] techniques are intended to optimize the code coverage of tests. 
+
+[[Static code analysis]]: verifying code without executing it.
+
+== Performance Testing ==
+Will the system work fast enough? under high workloads? How long will it last ?
+An important topic: [[Memory Leaks|memory leaks]].
+
+== Security testing ==
+Can we trust this application? 
+This is relevant for code acquired from third parties... you expect in-house built code to be ok.
+- apps on the apple store...
+
+= Startup Engineering =
+* No client
+* Can't afford to go through the traditional processes
+* Today: Web, Mobile
