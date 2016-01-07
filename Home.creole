@@ -15,9 +15,9 @@ Why do we need it?
 * [[SE Failures]]
 
 How does it address the problem?
-* [[Software Engineering Principles| Principles]]
-* [[Software Engineering Processes | Processes]]
-* [[Software Engineering Tools |Tools]]
+* [[Principles |Software Engineering Principles]]
+* [[Processes | Software Engineering Processes]]
+* [[Tools | Software Engineering Tools]]
 
 = Requirements Elicitation =
 
