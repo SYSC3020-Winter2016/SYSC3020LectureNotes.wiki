@@ -1,4 +1,5 @@
-Welcome to the SYSC3020 Lecture Notes for winter 2016!
+Welcome to the SYSC3020 Lecture Notes!
+This page lists the course overview and will point you to the various sub-pages.
 
 = Preview: What? Why? How? =
 
