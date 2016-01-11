@@ -17,9 +17,9 @@ US study (1995):
 
 
 * Soyuz spacecraft’s descent from the ISS on May 3rd 2003: Halfway back to Earth, for no apparent reason, the computer had suddenly begun searching for the ISS as if to dock with it.
-* Ariane 5 Flight 501:  The space rocket was destroyed. Cause: poor specifications, usage testing, and exception handling.
+* Ariane 5 Flight 501 (1996):  The space rocket was destroyed. Cause: poor specifications, usage testing, and exception handling (uncaught integer overflow). Cost = $370M
 * Therac-25: Radiation therapy and X-ray machine killed several patients. Cause: unanticipated, non-standard user inputs. 
-* NASA mission to Mars (Mars Climate Orbiter Spacecraft, 1999): Incorrect conversion from imperial-metric leads to loss of Mars satellite
+* NASA mission to Mars (Mars Climate Orbiter Spacecraft, 1998-1999): Incorrect units in control software (imperial instead of metric) leads to loss of Mars satellite (Mission cost = $327M)
 * FBI Virtual Case File: $170M in development over 3 years, useless, scrapped without being used. 
 * Louvois project, French ministry of defense, 2001-2013: IT system to manage MoD funds, mainly the soldiers' pay; initial project (adapted COTS) abandoned unfinished in 2003, next version developed in-house 2004-2006, modified 2006, outsourced 2008, deployed 2011, total cost ~80M euros, to be abandoned (announced in late 2013). It is estimated that errors (personnel not getting paid, etc.) amounted to 465M euros just for the year 2012.
 
