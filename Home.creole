@@ -12,7 +12,7 @@ Why do we need it?
 * Pressure on quality and costs.
 * High [[Complexity | Complexity of Software Engineering Projects]] of modern systems 
 * Large development teams need to be coordinated
-* [[SE Failures]]
+* [[Software Engineering Failures]]
 
 How does it address the problem?
 * [[Principles |Software Engineering Principles]]
