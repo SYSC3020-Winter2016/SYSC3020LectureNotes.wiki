@@ -1,6 +1,6 @@
 Experience shows that it's hard to develop large software systems right...
 
-= Surveys =
+== Surveys ==
 
 Standish Group surveyed 350 companies, over 8000 projects, in 1994
 31% cancelled before completed, 9-16% were delivered within cost and budget
@@ -10,8 +10,10 @@ Causes of failed projects:
 * Unrealistic expectations (9%) 
 * Lack of user involvement (12%) …
 
+US study (1995): 
+81 billion US$ spend per year for failing software development projects
 
-= Some Well Known Major Failures = 
+== Some Well Known Major Failures ==
 
 
 * Soyuz spacecraft’s descent from the ISS on May 3rd 2003: Halfway back to Earth, for no apparent reason, the computer had suddenly begun searching for the ISS as if to dock with it.
