@@ -6,7 +6,9 @@ Programs were input to the computer using punchcards.
 * Main problems: debugging, porting programs from one computer to another, reusing programs (it was very labor-intensive to write each program!)
 * Sounds familiar? Nowadays we still have trouble debugging, porting programs between operating systems and environments, and we would like to save money by reusing code better.
 
-Since the 1950s there has been huge progress in the way we write code, with first the use of assembly language, then the introduciton of high-level languages. What are the next steps? 
+Since the 1950s there has been huge progress in the way we write code, with first the use of assembly language, then the introduciton of high-level languages. 
+
+What are the next steps? 
 * Even higher-level languages! Javascript dialects (coffeescript), python compiles to C or to jvm-compatible bytecode.
 * Generate code using frameworks or UML tools: Describe your program functionality directly with a UML diagram and generate the code.
 * Using containers and virtualization to solve portability issues. Similar idea to the JVM: Docker can run arbitrary code in a container (doesn't need to be docker-compatible).
