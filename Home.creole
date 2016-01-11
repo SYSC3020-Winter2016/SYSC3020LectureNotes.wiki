@@ -8,6 +8,9 @@ What is Software Engineering?
 * Purpose: Improve [[Software Quality|quality]], lower costs
 * [[Activities Involved]]
 
+History
+* A brief look at the [[history of computing]] and its difficulties.
+
 Why do we need it? 
 * Pressure on quality and costs.
 * High [[Complexity | Complexity of Software Engineering Projects]] of modern systems 
