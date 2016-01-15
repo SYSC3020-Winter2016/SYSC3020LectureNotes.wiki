@@ -28,7 +28,7 @@ How does it address the problem?
 
 [Dutoit] A [[Requirements|requirement]] is a feature that the system must have or a constraint that it must satisfy to be accepted by the customer.
 
-We distinguish [[Functional requirements|functional]] and [[Non-functional Requirements|non-functional]] requirements.
+We distinguish functional and [[non-functional|Non-functional Requirements]] requirements.
 
 == Why do we need requirement specifications ? ==
 
@@ -36,14 +36,14 @@ The requirement specifications define what needs to be implemented, and serve as
 
 == The requirements elicitation process ==
 
-The first phase is the [[Requirements Elicitation|elicitation]] process with the customer (and other stakeholders), and the second phase is the [[Requirements Analysis|analysis]] phase, where these requirements are formalized in a [[Software Requirements Document|technical document]].
+The first phase is the [[elicitation|Requirements Elicitation]] process with the customer (and other stakeholders), and the second phase is the [[analysis|Requirements Analysis]] phase, where these requirements are formalized in a [[technical document|Software Requirements Document]].
 
 In practice, elicitation and analysis are done jointly. However, the elicitation model (called the system specification) is for the customer whereas the analysis model is intended for the developer.
 
 == Use Cases ==
 
 One functional specification of a software system is usually described as a [[Use Case|Use Case]]. A combination of use cases describe the whole of the software system's functional specification.
-The use cases and their relationships are summarized in a [[Use Case Diagram | UML use case diagram]], and use case descriptions follow a set [[Use Case Description Guidelines | guidelines]].
+The use cases and their relationships are summarized in a [[UML USe Case Diagram|Use Case Diagram ]], and use case descriptions follow set [[guidelines|Use Case Description Guidelines]].
 
 = Object-oriented Analysis =
 
