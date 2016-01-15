@@ -10,9 +10,10 @@ The customer's need is expressed as a list of requirements, which must be docume
 
 *[[Actors]] are the users and systems that interact with the system to be built.
 
+*[[Scenarios]] are informal narratives describing particular ways that the actors may interact with the system.
+
 *[[Use Cases]] are functionalities that the system must offer to the actors.
 
-*[[Scenarios]] are narratives (stories) describing particular ways that a use case might unfold.
 
 *3 types of engineering:
 **Greenfield engineering: starting from scratch
@@ -21,7 +22,7 @@ The customer's need is expressed as a list of requirements, which must be docume
 
 = Requirements Elicitation Process =
 
-*The requirements elicitation happens with the customer
+*The requirements elicitation process happens with the customer
 *It can take the form of meetings, or the observation of users performing the tasks for which they need the system (using an existing system, or whatever they currently have)
 
 == Identifying actors ==
@@ -49,9 +50,10 @@ Questions to ask:
 *What data will the actor create, store, change, remove or add in the system?
 *What external changes / events does the system need to know about?
 *What changes or events will the actor of the system need to be informed about?
-*If a system is present, sit with end user and go through it
+
 
 Sources of information:
+* If a system is present, sit with end user and go through it
 * User manuals of previous systems, procedure manuals, company standards, user and client interviews
 
 == Identifying use cases ==
