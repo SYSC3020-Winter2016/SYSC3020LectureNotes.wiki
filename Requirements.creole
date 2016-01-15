@@ -16,17 +16,7 @@ The stakeholders and their interests include:
 *Test Engineers: need to design tests to validte that system performs as expected
 *Maintenance engineers: will use the document as basis to understand the system, maintain it (i.e. fix it and make it evolve to meet future needs).
 
-= Concepts = 
-
-== Types of Engineering ==
-*3 types of engineering:
-**Greenfield engineering: starting from scratch
-**Re-engineering: have an existing system that we are changing: requirements may include some existing implementation
-**Interface Engineering: Adding components to a system, to serve new markets, new technologies, etc. Strong interoperability constraints.
-
-We will focus on functional requirements defined through narratives (scenarios and use cases). They are not the only possible ways of expressing requirements.
-
-== Qualities of Requirements == 
+= Qualities of Requirements =
 
 *Clear, unambiguous, understandable : there may be a trade-off between formalism and understandability: "plain" language is easier to understand but is more ambiguous.
 *Realistic (achievable)
