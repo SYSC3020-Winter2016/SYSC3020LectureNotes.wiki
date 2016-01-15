@@ -1,63 +1,28 @@
 = Introduction =
 
-*Requirements outline the tasks that the system will perform
-*Requirements need to be explicitly stated and documented (e.g. contract)
-*Must focus on the customer's problem
-*Requirements should be brief, concise, fact-based
-*[[Functional Requirements]]: what tasks the system will perform
-*[[Non-functional Requirements]]: what properties the system has, i.e. contraints on the possible solutions
+The purpose of the requirement elicitation phase is to identify the customer's need, and determine what system should be built as a solution to this need: **what** this system should **do**, and what **constraints** exist on this funtionality, e.g. how reliably or how fast the system is expected to function.
+
+The customer's need is expressed as a list of requirements, which must be documented and agreed upon by all stakeholders. Details of the functionality will be expressed by Use Cases and Scenarios. (note: this is not the only possible way of describing a system's requirements.)
+
+= Concepts =
+
+* [[Requirements]] are short statements describing the tasks that the system will perform, representing the customer's need. They must be brief, concise, fact-based. 
+
+*[[Actors]] are the users and systems that interact with the system to be built.
+
+*[[Use Cases]] are functionalities that the system must offer to the actors.
+
+*[[Scenarios]] are narratives (stories) describing particular ways that a use case might unfold.
+
 *3 types of engineering:
 **Greenfield engineering: starting from scratch
 **Re-engineering: have an existing system that we are changing: requirements may include some existing implementation
 **Interface Engineering: Adding components to a system, to serve new markets, new technologies, etc. Strong interoperability constraints.
 
-= Concepts = 
-
-We will focus on functional requirements defined through narratives (scenarios and use cases). They are not the only possible ways of expressing requirements.
-
-== Qualities of Specification == 
-
-*Clear, unambiguous, understandable 
-*Realistic
-*Correspond to real needs
-*Verifiable
-*Consistency: this may not be immediately clear until all the details are outlined where we can see some things contradicting each other
-*Prioritizing certain specifications
-
-== Actors ==
-
-*Can be human or external system
-*Defines system boundaries
-*Finds all stakeholders
-*Differentiate them by each having a different functionality rather than just by roles`
-
-== Scenario == 
-
-*A concrete, focused, informal description of a single feature of the system used by a single actor
-*Understood by clients and users
-*Developers and users write and refine a series of scenarios in order to gain a shared understanding of what the system should be
-*Iterative process
-
-== Use Case ==
-
-*Abstraction that describes a class of scenarios
-**A scenario is an instance of a use case
-*Specifies //all possible scenarios// for a functionality
-*Always initiated by an actor but may interact with other actors as well
-*Complete flow of events through the system
-
-== Functional Requirements ==
-
-See [[Functional Requirements]] 
-
-== Non Functional Requirements ==
-
-See [[Non-Functional Requirements]]
-
 = Requirements Elicitation Process =
 
 *The requirements elicitation happens with the customer
-*It can take the form of meetings, with questionnaires, or the observation of users performing the tasks for which they need the system (using an existing system, or whatever they currently have)
+*It can take the form of meetings, or the observation of users performing the tasks for which they need the system (using an existing system, or whatever they currently have)
 
 == Identifying actors ==
 
@@ -100,6 +65,6 @@ Sources of information:
 Steps to formulate a Use Case (see [[Use Case Description Guidelines|these guidelines]] for more details)
 #Name the use case
 #Find actors (generalize)
-#Form the flow of events
+#Describe the flow of events
 #Identify pre and post conditions, exceptions
 #Identify any quality ([[NF|Non-Functional Requirements]]) requirement
