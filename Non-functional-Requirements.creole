@@ -5,19 +5,18 @@ A non-functional requirement is a desired property of the system that restricts 
 * Usability: the ease with which a user can learn to operate, prepare inputs for, and interpret outputs of a system. 
 ** Relates to the user interface—number of nested levels in menus, color schemes …, online help, level of documentation …
 * Dependability: the property of a system such that reliance can justifiably be placed on the service it delivers. Includes reliability, robustness, and safety.
-* Reliability: the ability of a system to perform its required functions under stated conditions for a specified period of time. 
-** Includes acceptable mean time to failure, the ability to detect specified faults or withstand specified security attacks
-* Robustness: the degree to which a system can function correctly in the presence of invalid inputs or stressful environment conditions.
-* Safety: A measure of the absence of catastrophic consequences to the environment.
+** Reliability: the ability of a system to perform its required functions under stated conditions for a specified period of time. Includes acceptable mean time to failure, the ability to detect specified faults or withstand specified security attacks.
+** Robustness: the degree to which a system can function correctly in the presence of invalid inputs or stressful environment conditions.
+** Safety: A measure of the absence of catastrophic consequences to the environment.
 * Performance: Quantifiable attributes of the system such as response time, throughput, availability, accuracy.
-* Response time: how quickly the system reacts to a user input.
-* Throughput: how much work the system can accomplish within a specified amount of time.
-* Availability: the degree to which a system is operational and accessible when required for use.
+** Response time: how quickly the system reacts to a user input.
+** Throughput: how much work the system can accomplish within a specified amount of time.
+** Availability: the degree to which a system is operational and accessible when required for use.
 ** e.g., an availability of 0.998 means that in every 1000 time units, the system is likely to be available for 998 of these.
-* Accuracy: a quantitative measure of the magnitude of error
-* Supportability: Requirements concerned with the ease of changes to the system after deployment. Includes adaptability, maintainability.
-* Adaptability: the ability to change the system to deal with additional application domain concepts.
-* Maintainability: the ability to change the system to deal with new technology or to fix defects.
+** Accuracy: a quantitative measure of the magnitude of error
+* Supportability: Requirements concerned with the ease of changes to the system after deployment. 
+** Adaptability: the ability to change the system to deal with additional application domain concepts.
+** Maintainability: the ability to change the system to deal with new technology or to fix defects.
 
 **Sommerville's Classification**
 {{sommerville-classification.png|Sommerville's Classification}}
