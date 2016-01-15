@@ -70,27 +70,27 @@ The functional requirement is **describing the behavior of the system** as it re
 Below are some typical NF requirements
 
 === List of typical NF Requirements === 
-Accessibility
-Capacity, current and forecast
-Compliance
-Documentation
-Disaster recovery
-Efficiency
-Effectiveness
-Extensibility
-Fault tolerance
-Interoperability
-Maintainability
-Privacy
-Portability
-Quality
-Reliability
-Resilience
-Response time
-Robustness
-Scalability
-Security
-Stability
-Supportability
-Testability
+*Accessibility
+*Capacity, current and forecast
+*Compliance
+*Documentation
+*Disaster recovery
+*Efficiency
+*Effectiveness
+*Extensibility
+*Fault tolerance
+*Interoperability
+*Maintainability
+*Privacy
+*Portability
+*Quality
+*Reliability
+*Resilience
+*Response time
+*Robustness
+*Scalability
+*Security
+*Stability
+*Supportability
+*Testability
 
