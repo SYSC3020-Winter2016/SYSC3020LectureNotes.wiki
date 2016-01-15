@@ -8,11 +8,11 @@ The customer's need is expressed as a list of requirements, which must be docume
 
 * [[Requirements]] are short statements describing the tasks that the system will perform, representing the customer's need. They must be brief, concise, fact-based. 
 
-*[[Actors]] are the users and systems that interact with the system to be built.
+*[[Actors|Use Case Model]] are the users and systems that interact with the system to be built.
 
-*[[Scenarios]] are informal narratives describing particular ways that the actors may interact with the system.
+*[[Scenarios|Use Case Model]] are informal narratives describing particular ways that the actors may interact with the system.
 
-*[[Use Cases]] are functionalities that the system must offer to the actors.
+*[[Use Cases|Use Case Model]] are functionalities that the system must offer to the actors.
 
 
 *3 types of engineering:
