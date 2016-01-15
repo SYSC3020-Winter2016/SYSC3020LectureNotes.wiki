@@ -15,9 +15,9 @@ Specification of [[Non-functional requirements]] (e.g. standards to be met, plat
 = System Models =
 * Scenarios (optional)
 * Use Case Model:
-It is important to define who the actors are, and to have a [[UML| use case diagram]] summarizing all of the actors and use cases.
+It is important to define who the actors are, and to have a [[use case diagram|UML]] summarizing all of the actors and use cases.
 * Object Model, with class diagrams
-* Dynamic Models: illustrate use cases with [[UML|statechart]] and [[UML|sequence diagrams]].
+* Dynamic Models: illustrate use cases with [[statechart|UML]] and [[sequence diagrams|UML]].
 = User interface= 
 navigational paths and screen mock-ups
 = Glossary =
