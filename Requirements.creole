@@ -23,5 +23,5 @@ The stakeholders and their interests include:
 *Correspond to real needs
 *Verifiable: as the requirements serve as a kind of contract between the stakeholders, it is important that it can be unequivocally demonstrated whether a system fulfills each of its requirements.
 *Consistency: this may not be immediately clear until all the details are outlined where we can see some things contradicting each other
-*Prioritized: Not all requirements are equally important: for example, for a radiation machine (recall the [[Therac case|Software Engineering Failures]]) the safety of the patient is certainly more important than the usability of the operator interface.
+*Prioritized: Not all requirements are equally important: for example, for a radiation machine (recall the [[Therac-25 case|Software Engineering Failures]]) the safety of the patient is certainly more important than the usability of the operator interface.
 
