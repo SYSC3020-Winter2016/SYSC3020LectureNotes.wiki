@@ -1,7 +1,7 @@
 = Intoduction = 
 
 *Drive all software engineering techniques
-*Deal with complexity and achieve [[software quality]]
+*Deal with complexity and achieve [[software quality|Quality]]
 
 = Principles =
 
