@@ -1,5 +1,5 @@
 The Use Case Model is a complete representaiton of the system functionality.
-It should be illustrated by a [[Use Case Diagram|UML]].
+It should be illustrated by a [[Use Case Diagram]].
 
 = Actors =
 
