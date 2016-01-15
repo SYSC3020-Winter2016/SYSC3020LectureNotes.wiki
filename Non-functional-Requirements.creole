@@ -18,8 +18,7 @@ A non-functional requirement is a desired property of the system that restricts 
 ** Adaptability: the ability to change the system to deal with additional application domain concepts.
 ** Maintainability: the ability to change the system to deal with new technology or to fix defects.
 
-**Sommerville's Classification**
-{{sommerville-classification.png|Sommerville's Classification}}
+== Sommerville's Classification ==
 
 = Examples =
 
