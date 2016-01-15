@@ -1,0 +1,1 @@
+{{https://github.com/SYSC3020-Winter2016/SYSC3020LectureNotes/blob/master/images/UseCaseDiagram.png|use case diagram}}
