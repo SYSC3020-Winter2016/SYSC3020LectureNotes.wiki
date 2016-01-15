@@ -1,0 +1,25 @@
+(or: Requirements Analysis Document)
+
+= Cover page =
+* Name of the project/product
+* Date
+* Version number
+* Author(s)
+* Responsibilities of every author
+* Key changes since last version
+= Introduction =
+= Functional requirements =
+Specification of [[Functional requirements]].
+= Non-functional requirements = 
+Specification of [[Non-functional requirements]] (e.g. standards to be met, platform, memory requirements)
+= System Models =
+* Scenarios (optional)
+* Use Case Model:
+It is important to define who the actors are, and to have a [[UML| use case diagram]] summarizing all of the actors and use cases.
+* Object Model, with class diagrams
+* Dynamic Models: illustrate use cases with [[UML|statechart]] and [[UML|sequence diagrams]].
+= User interface= 
+navigational paths and screen mock-ups
+= Glossary =
+
+A short definition of each concept (classes) used in the models.
