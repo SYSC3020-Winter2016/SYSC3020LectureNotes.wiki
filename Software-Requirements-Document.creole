@@ -14,7 +14,7 @@ Specification of [[Functional requirements]].
 Specification of [[Non-functional requirements]] (e.g. standards to be met, platform, memory requirements)
 = System Models =
 * Scenarios (optional)
-* Use Case Model:
+* [[Use Case Model]]:
 It is important to define who the actors are, and to have a [[use case diagram|UML]] summarizing all of the actors and use cases.
 * Object Model, with class diagrams
 * Dynamic Models: illustrate use cases with [[statechart|UML]] and [[sequence diagrams|UML]].
