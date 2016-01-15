@@ -1,0 +1,105 @@
+= Introduction =
+
+*Requirements outline the tasks that the system will perform
+*Requirements need to be explicitly stated and documented (e.g. contract)
+*Must focus on the customer's problem
+*Requirements should be brief, concise, fact-based
+*[[Functional Requirements]]: what tasks the system will perform
+*[[Non-functional Requirements]]: what properties the system has, i.e. contraints on the possible solutions
+*3 types of engineering:
+**Greenfield engineering: starting from scratch
+**Re-engineering: have an existing system that we are changing: requirements may include some existing implementation
+**Interface Engineering: Adding components to a system, to serve new markets, new technologies, etc. Strong interoperability constraints.
+
+= Concepts = 
+
+We will focus on functional requirements defined through narratives (scenarios and use cases). They are not the only possible ways of expressing requirements.
+
+== Qualities of Specification == 
+
+*Clear, unambiguous, understandable 
+*Realistic
+*Correspond to real needs
+*Verifiable
+*Consistency: this may not be immediately clear until all the details are outlined where we can see some things contradicting each other
+*Prioritizing certain specifications
+
+== Actors ==
+
+*Can be human or external system
+*Defines system boundaries
+*Finds all stakeholders
+*Differentiate them by each having a different functionality rather than just by roles`
+
+== Scenario == 
+
+*A concrete, focused, informal description of a single feature of the system used by a single actor
+*Understood by clients and users
+*Developers and users write and refine a series of scenarios in order to gain a shared understanding of what the system should be
+*Iterative process
+
+== Use Case ==
+
+*Abstraction that describes a class of scenarios
+**A scenario is an instance of a use case
+*Specifies //all possible scenarios// for a functionality
+*Always initiated by an actor but may interact with other actors as well
+*Complete flow of events through the system
+
+== Functional Requirements ==
+
+See [[Functional Requirements]] 
+
+== Non Functional Requirements ==
+
+See [[Non-Functional Requirements]]
+
+= Requirements Elicitation Process =
+
+*The requirements elicitation happens with the customer
+*It can take the form of meetings, with questionnaires, or the observation of users performing the tasks for which they need the system (using an existing system, or whatever they currently have)
+
+== Identifying actors ==
+
+Questions to ask:
+*Which user groups are supported by the system to perform their work?
+*Which user groups execute the system’s main functions?
+*Which user groups perform secondary functions, such as maintenance and administration?
+*Will the system interact with any external hardware or software system?
+
+**May be various users: we must generalize to //classes// of users/roles/groups**
+
+* Example (from [[FRIEND]]):
+
+Firefighters, police officers, dispatchers, investigators, …
+
+A firefighter and a field police officer share the same interface, both involved with a single incident on the field: merge into one actor ("FieldOfficer").
+
+Dispatcher manages multiple concurrent incidents and requires access to more information.
+
+== Identifying scenarios ==
+
+Questions to ask:
+*What are the primary tasks that the system needs to perform?
+*What data will the actor create, store, change, remove or add in the system?
+*What external changes / events does the system need to know about?
+*What changes or events will the actor of the system need to be informed about?
+*If a system is present, sit with end user and go through it
+
+Sources of information:
+* User manuals of previous systems, procedure manuals, company standards, user and client interviews
+
+== Identifying use cases ==
+
+*Find hints for a use case in the scenario descriptions
+*Abstract away details of the situation 
+*"What if..." questions to find alternative scenarios and generalize
+*Can have alternate flows
+**If too different, may just be a different use case
+
+Steps to formulate a Use Case (see [[Use Case Description Guidelines|these guidelines]] for more details)
+#Name the use case
+#Find actors (generalize)
+#Form the flow of events
+#Identify pre and post conditions, exceptions
+#Identify any quality ([[NF|Non-Functional Requirements]]) requirement
