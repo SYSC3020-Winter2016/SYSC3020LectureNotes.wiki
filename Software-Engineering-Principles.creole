@@ -1,0 +1,49 @@
+= Intoduction = 
+
+*Drive all software engineering techniques
+*Deal with complexity and achieve [[software quality]]
+
+= Principles =
+
+== Rigor and Formality ==
+
+*Well-defined, repeatable, technically sound processes (e.g. mathematical formulas)
+*Need to use formal language to reduce ambiguity and cover all cases thoroughly ([[UML]] is a (semi-)formal language)
+
+== Separation of concerns ==
+
+*"Divide and Conquer" technique 
+*Break down into smaller problems that can be tackled individually (minimal overlap)
+
+Separated into:
+*Life-cycle phases
+*Qualities
+*Product views (e.g. UML diagrams)
+*Product parts (subsystems, components)
+
+== Modularity == 
+
+*Helps in separation of concerns by breaking up the system
+*Developed and fixed independently (no effect on others)
+
+== Abstraction ==
+
+*Not having all the details -- taking the big picture
+*Identifies important aspects
+
+== Anticipation of Change ==
+
+*Software undergoes change constantly
+*Need to be ready for change in the design (e.g. layered architecture, external configuration files...)
+*Configuration management ([[Version Control]] for code and documentation)
+*Documentation allows future contributors to understand and change a system
+
+== Generality ==
+*Giving a solution as general as possible to reuse the code
+
+== Incrementality == 
+
+*Start with small increments and show client as you go along
+**Allows for early feedback. 
+*Initial requirements are often not stable or even fully understood 
+*[[Cost of Change]] increases as we move forward with the software process
