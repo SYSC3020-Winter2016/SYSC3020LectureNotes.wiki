@@ -1,0 +1,23 @@
+Unified Modeling Language (UML)
+
+* Now the de-facto standard for OO software development
+* 70% of IT shops use the UML in one way or another
+* 90% of the Fortune 500 companies use the UML in one way or another
+
+ = UML References =
+* Books
+ ** Bruegge & Dutoit textbook
+* Online references 
+** http://msdn.microsoft.com/en-us/library/dd409436.aspx
+** http://www.holub.com/goodies/uml/
+** http://www.uml.org/ (most official, but not practical)
+
+= Diagrams = 
+
+The main types of diagram that we will use are:
+
+* [[Use Case Diagram]]
+* [[Statechart Diagram]]
+* [[Class Diagram]]
+* [[Sequence Diagram]]
+
