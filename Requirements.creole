@@ -5,7 +5,7 @@ They must focus on the customer's problem. They must be brief, concise, fact-bas
 
 We distinguish functional and non-functional requirements:
 * functional: what the system must do
-* non-functional: constraints on how this can be done, e.g. how fast, how reliably, etc.
+* [[non-functional|Non-functional Requirements]]: constraints on how this can be done, e.g. how fast, how reliably, etc.
 
 = Purpose of Requirements = 
 They serve for communication and agreement between the stakeholders.
