@@ -62,7 +62,7 @@ Sources of information:
 *Can have alternate flows
 **If too different, may just be a different use case
 
-Steps to formulate a Use Case (see [[Use Case Description Guidelines|these guidelines]] for more details)
+Steps to formulate a Use Case (see [[Use Case Description Guidelines]])
 #Name the use case
 #Find actors (generalize)
 #Describe the flow of events
