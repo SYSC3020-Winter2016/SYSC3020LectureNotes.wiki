@@ -25,3 +25,14 @@ The stakeholders and their interests include:
 *Consistency: this may not be immediately clear until all the details are outlined where we can see some things contradicting each other
 *Prioritized: Not all requirements are equally important: for example, for a radiation machine (recall the [[Therac-25 case|Software Engineering Failures]]) the safety of the patient is certainly more important than the usability of the operator interface.
 
+== What is usually not in the Requirements ? ==
+
+*System structure, implementation technology
+*Development methodology
+*Development environment
+*Implementation language
+*Reusability
+
+It is desirable that none of these be constrainted by the client. But:
+* In situations of interface engineering, the implementation technology / language may be constrained by the existing system.
+* in certain application domains, like airborne systems, military systems, there are (international) standards to follow.
