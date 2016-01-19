@@ -94,28 +94,28 @@ yes:
 **Example: 
 ***no:Use case CreateIncident extends the current use case.
 ***yes:EXTENDED BY USE CASE CreateIncident
-
 * **RFS** = reference flow step (number(s))
 **Grammar: 
 ***RFS <reference flow step #> (specific alternative flow)
 ***RFS <reference flow step numbers> (bounded alternative flow)
 ***Not required for global alternative flow.
-
 **Explanation: A specific or bounded alternative flow must correspond to exactly one or more than one reference flow steps.
 **Example: RFS Basic Flow 5-7, 10, 14 …
+
 * **IF, THEN, ELSE, ELSEIF, and ENDIF** = conditional logic. 
 **Grammar: 
 ***IF <condition> THEN <steps> ENDIF
 ***IF <condition> THEN <steps> – ELSE <steps> ENDIF
 ***IF <condition> THEN <steps> – ELSEIF <condition> THEN <steps> ENDIF
 **Example: IF the system recognizes the ATM card, THEN the system reads the ATM card number, ENDIF.
+
 * **MEANWHILE** = concurrency.
 **Grammar: <action> MEANWHILE <action> 
 **Example: 
 ***no: the system cancels the transaction and ejects the card.
 ***yes: the system cancels the transaction MEANWHILE the system ejects the card.
 
-* VALIDATES THAT = a condition is evaluated. 
+* **VALIDATES THAT** = a condition is evaluated. 
 **Grammar: VALIDATES THAT <condition>
 **Explanation: a condition is evaluated and must be true to proceed to the next step. 
 the alternative case (the condition does not hold) must be described in a corresponding alternative flow (BFS). 
@@ -123,7 +123,7 @@ the alternative case (the condition does not hold) must be described in a corres
 ***no: the system checks whether the user-entered PIN…
 ***yes: the system VALIDATES THAT the user-entered PIN…
 
-* DO … UNTIL = iteration. 
+* **DO … UNTIL** = iteration. 
 **Grammar: DO <steps> UNTIL <condition >
 **Explanation: Following keyword DO is a sequence of steps. Following keyword UNTIL is a loop ending condition. 
 **Example:
@@ -132,6 +132,6 @@ the alternative case (the condition does not hold) must be described in a corres
 ***action2
 ***UNTIL condition
 
-* ABORT = an exceptionally exit action. 
+* **ABORT** = an exceptionally exit action. 
 **Grammar: ABORT
 **Explanation: Used in alternative flows, iterative, and conditional logic sentences. It means the ending of a use case. An alternative flow ends either with ABORT or RESUME STEP.
