@@ -54,26 +54,25 @@ The FieldOfficer has received an explanation indicating why the transaction coul
 * A use case should not exceed two or three pages in length. Otherwise, use include and extends relationships to decompose it in smaller use cases.
 == Flow of Events ==
 
-Describe the flow of events sequentially (a use case describes what should happen). The causal relationship between successive steps should be clear.
+* Describe the flow of events sequentially (a use case describes what should happen). The causal relationship between successive steps should be clear.
 
-Steps should be phrased in the active voice. This makes it explicit who accomplished the step. The subject of a sentence should be "the system" or an actor. This helps clarify the boundary of the system. Describe one action per sentence, use present tense only.
+* Steps should be phrased in the active voice. This makes it explicit who accomplished the step. The subject of a sentence should be "the system" or an actor. This helps clarify the boundary of the system. Describe one action per sentence, use present tense only.
+** **no:** The card is ejected. 
+** **yes:** The system ejects the ATM card. 
 
-**no:** The card is ejected. 
-**yes:** The system ejects the ATM card. 
+* Do not describe Actor-to-actor interactions: these interactions are not supported by the software you specify.
+** **no:** The customer gives the teller the ATM card.
+** **yes:** The customer inserts the ATM card into the card reader.  
 
-Do not describe Actor-to-actor interactions: these interactions are not supported by the software you specify.
-**no:** The customer gives the teller the ATM card.
-**yes:** The customer inserts the ATM card into the card reader.  
+* Clearly describe the interaction between the system and actors without omitting its sender and receiver.
+** **no:** Customer enters PIN.
+** **yes:** ATM customer enters PIN number to the system.
 
-Clearly describe the interaction between the system and actors without omitting its sender and receiver.
-no: Customer enters PIN.
-yes: ATM customer enters PIN number to the system.
-
-Use declarative sentence only. “Is the system idle?” is a non-declarative sentence. 
+* Use declarative sentence only. “Is the system idle?” is a non-declarative sentence. 
 Use words in a consistent way. Keep one term to describe one thing (e.g. Customer, User, Person... pick one.). Avoid pronouns (it, he), repeat who/what this refers to instead.
 
-Don’t use modal verbs (e.g., might) nor adverbs (e.g., very, hardly, never)
-**no:** The system might eject the card.	The system likely ejects the card.
+* Don’t use modal verbs (e.g., might) nor adverbs (e.g., very, hardly, never)
+**no:** The system might eject the card, The system likely ejects the card.
 
 Use simple sentences only. A simple sentence must contain only one subject and one predicate.
 no: System displays customer accounts and prompts customer for transaction type…
