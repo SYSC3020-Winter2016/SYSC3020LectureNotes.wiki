@@ -73,8 +73,7 @@ Use declarative sentence only. “Is the system idle?” is a non-declarative se
 Use words in a consistent way. Keep one term to describe one thing (e.g. Customer, User, Person... pick one.). Avoid pronouns (it, he), repeat who/what this refers to instead.
 
 Don’t use modal verbs (e.g., might) nor adverbs (e.g., very, hardly, never)
-The system might eject the card.	The system likely ejects the card.
-The system ejects the card.	The system ejects the card
+**no:** The system might eject the card.	The system likely ejects the card.
 
 Use simple sentences only. A simple sentence must contain only one subject and one predicate.
 no: System displays customer accounts and prompts customer for transaction type…
@@ -84,43 +83,41 @@ yes:
 
 === Special Terms ===
 
-* INCLUDE USE CASE = including another use cases. 
-**Grammar:**
-INCLUDE USE CASE <included use case name>
-**Example:** 
-Include ValidatePIN use case.
-INCLUDE USE CASE ValidatePIN
+* **INCLUDE USE CASE** = including another use cases. 
+**Grammar: INCLUDE USE CASE <included use case name>
+**Example: 
+***no: Include ValidatePIN use case. 
+***yes:INCLUDE USE CASE ValidatePIN
 
-* EXTENDED BY USE CASE = extension by another use case. 
-**Grammar:**
-EXTENDED BY USE CASE <extending use case>
-**Example: **
-Use case CreateIncident extends the current use case.
-EXTENDED BY USE CASE CreateIncident
+* **EXTENDED BY USE CASE** = extension by another use case. 
+**Grammar: EXTENDED BY USE CASE <extending use case>
+**Example: 
+***no:Use case CreateIncident extends the current use case.
+***yes:EXTENDED BY USE CASE CreateIncident
 
-* RFS = reference flow step (number(s))
-**Grammar:**
+* **RFS** = reference flow step (number(s))
+**Grammar: RFS <reference flow step #> (specific alternative flow)
 
-RFS <reference flow step #> (specific alternative flow)
 RFS <reference flow step numbers> (bounded alternative flow)
+
 Not required for global alternative flow.
-**Explanation**
+
+**Explanation
 A specific or bounded alternative flow must correspond to exactly one or more than one reference flow steps.
-Example: 
+**Example: 
 RFS Basic Flow 5-7, 10, 14 …
 
 
-* IF, THEN, ELSE, ELSEIF, and ENDIF = conditional logic. 
+* **IF, THEN, ELSE, ELSEIF, and ENDIF** = conditional logic. 
 
-**Grammar**
-IF <condition> THEN <steps> ENDIF
+**Grammar: IF <condition> THEN <steps> ENDIF
 IF <condition> THEN <steps> – ELSE <steps> ENDIF
 IF <condition> THEN <steps> – ELSEIF <condition> THEN <steps> ENDIF
 
-**Example: **
+**Example:
 IF the system recognizes the ATM card, THEN the system reads the ATM card number, ENDIF.
 
-* MEANWHILE = concurrency.
+* **MEANWHILE** = concurrency.
 **Grammar**
 <action> MEANWHILE <action> 
 
