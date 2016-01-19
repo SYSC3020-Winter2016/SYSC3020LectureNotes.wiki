@@ -22,3 +22,7 @@ It should be illustrated by a [[Use Case Diagram]].
 *Specifies //all possible scenarios// for a functionality
 *Always initiated by an actor but may interact with other actors as well
 *Complete flow of events through the system
+
+== Writing a Use Case ==
+
+See [Use Case Writing Guidelines] with template, examples, explanations.
