@@ -1,0 +1,159 @@
+Here we discuss how to write a Use Case. 
+
+Use Cases are then collected in the [[Software Requirements Document]].
+
+= Steps in Formulating a Use Case = 
+
+# First name the use case
+# Then  find the actors
+** Generalize the concrete names (“Bob”) to participating actors (“Field officer”)
+# Then concentrate on the flow of events
+# Identify Pre and post conditions, exceptions
+# Identify and write down any quality ([[Non-Functional Requirements|NF]]) requirement
+
+== Example ==
+ (from [[FRIEND]] system)
+
+* Use case name: ReportEmergency	
+* Participating Actors: ReportEmergency
+** Field Officer (Initiator)
+** Dispatcher 	
+* Flow of Events: 
+## The FieldOfficer activates the “Report Emergency” function on her terminal. 
+## FRIEND responds by presenting a form to the officer.
+## The FieldOfficer fills the form, by selecting the emergency level, type, location, and brief description of the situation. The ## FieldOfficer also describes possible responses to the emergency situation. Once the form is completed, the FieldOfficer submits the form
+## FRIEND receives the form and notifies the Dispatcher.
+## The Dispatcher reviews the submitted information and creates an incident in the database by invoking the OpenIncident use case. The Dispatcher acknowledges the emergency report and selects a response.
+
+* Precondition: 
+**The FieldOfficer is logged into FRIEND
+* Post-condition: 
+** The FieldOfficer has received an acknowledgement and the selected response from the Dispatcher, OR
+The FieldOfficer has received an explanation indicating why the transaction could not be processed
+
+* Exceptions:
+** The FieldOfficer is notified immediately if the connection between her terminal and the central is lost.
+** The Dispatcher is notified immediately if the connection between any logged in FieldOfficer and the central is lost.
+
+* Non-functional requirements:
+** The FieldOfficer’s report is acknowledged within 30 seconds. 
+** The selected response arrives no later than 2 minutes after it is sent by the Dispatcher.
+
+= Guidelines =
+
+* Use cases should be named with verb phrases. The name of the use case should indicate what the user is trying to accomplish (e.g., //ReportEmergency//, //OpenIncident//).
+
+* Actors should be named with noun phrases (e.g., //FieldOfficer//, //Dispatcher//, //Victim//).
+
+* A use case should describe a complete user transaction (e.g., the ReportEmergency use case describes all the steps between initiating the emergency reporting and receiving an acknowledgement).
+
+* Exceptions and alternative flows should be described separately.
+
+* A use case should **not** describe the user interface of the system. This takes away the focus from the actual steps accomplished by the user and is better addressed with visual mockups (e.g., the ReportEmergency only refers to the “Report Emergency” function, not the menu, the button, nor the actual command that corresponds to this function).
+
+* A use case should not exceed two or three pages in length. Otherwise, use include and extends relationships to decompose it in smaller use cases.
+== Flow of Events ==
+
+Describe the flow of events sequentially (a use case describes what should happen). The causal relationship between successive steps should be clear.
+
+Steps should be phrased in the active voice. This makes it explicit who accomplished the step. The subject of a sentence should be "the system" or an actor. This helps clarify the boundary of the system. Describe one action per sentence, use present tense only.
+
+**no:** The card is ejected. 
+**yes:** The system ejects the ATM card. 
+
+Do not describe Actor-to-actor interactions: these interactions are not supported by the software you specify.
+**no:** The customer gives the teller the ATM card.
+**yes:** The customer inserts the ATM card into the card reader.  
+
+Clearly describe the interaction between the system and actors without omitting its sender and receiver.
+no: Customer enters PIN.
+yes: ATM customer enters PIN number to the system.
+
+Use declarative sentence only. “Is the system idle?” is a non-declarative sentence. 
+Use words in a consistent way. Keep one term to describe one thing (e.g. Customer, User, Person... pick one.). Avoid pronouns (it, he), repeat who/what this refers to instead.
+
+Don’t use modal verbs (e.g., might) nor adverbs (e.g., very, hardly, never)
+The system might eject the card.	The system likely ejects the card.
+The system ejects the card.	The system ejects the card
+
+Use simple sentences only. A simple sentence must contain only one subject and one predicate.
+no: System displays customer accounts and prompts customer for transaction type…
+yes:
+1. The system displays ATM customer accounts. 
+2. The system prompts ATM customer for transaction type.
+
+=== Special Terms ===
+
+* INCLUDE USE CASE = including another use cases. 
+**Grammar:**
+INCLUDE USE CASE <included use case name>
+**Example:** 
+Include ValidatePIN use case.
+INCLUDE USE CASE ValidatePIN
+
+* EXTENDED BY USE CASE = extension by another use case. 
+**Grammar:**
+EXTENDED BY USE CASE <extending use case>
+**Example: **
+Use case CreateIncident extends the current use case.
+EXTENDED BY USE CASE CreateIncident
+
+* RFS = reference flow step (number(s))
+**Grammar:**
+
+RFS <reference flow step #> (specific alternative flow)
+RFS <reference flow step numbers> (bounded alternative flow)
+Not required for global alternative flow.
+**Explanation**
+A specific or bounded alternative flow must correspond to exactly one or more than one reference flow steps.
+Example: 
+RFS Basic Flow 5-7, 10, 14 …
+
+
+* IF, THEN, ELSE, ELSEIF, and ENDIF = conditional logic. 
+
+**Grammar**
+IF <condition> THEN <steps> ENDIF
+IF <condition> THEN <steps> – ELSE <steps> ENDIF
+IF <condition> THEN <steps> – ELSEIF <condition> THEN <steps> ENDIF
+
+**Example: **
+IF the system recognizes the ATM card, THEN the system reads the ATM card number, ENDIF.
+
+* MEANWHILE = concurrency.
+**Grammar**
+<action> MEANWHILE <action> 
+
+**Example: **
+the system cancels the transaction and ejects the card.
+the system cancels the transaction MEANWHILE the system ejects the card.
+
+* VALIDATES THAT = a condition is evaluated. 
+**Grammar**
+VALIDATES THAT <condition>
+
+**Explanation**
+a condition is evaluated and must be true to proceed to the next step. 
+the alternative case (the condition does not hold) must be described in a corresponding alternative flow (BFS). 
+
+**Example: **
+no: the system checks whether the user-entered PIN…
+yes: the system VALIDATES THAT the user-entered PIN…
+
+* DO … UNTIL = iteration. 
+**Grammar**
+DO <steps> UNTIL <condition >
+**Explanation**
+Following keyword DO is a sequence of steps. Following keyword UNTIL is a loop ending condition. 
+**Example: **
+DO
+action1
+action2
+UNTIL condition
+
+* ABORT = an exceptionally exit action. 
+**Grammar**
+ABORT
+**Explanation**
+Used in alternative flows, iterative, and conditional logic sentences. It means the ending of a use case.
+An alternative flow ends either with ABORT or RESUME STEP.
