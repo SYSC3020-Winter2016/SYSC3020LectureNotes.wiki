@@ -25,4 +25,4 @@ It should be illustrated by a [[Use Case Diagram]].
 
 == Writing a Use Case ==
 
-See [Use Case Writing Guidelines] with template, examples, explanations.
+See [[Use Case Writing Guidelines]] with template, examples, explanations.
