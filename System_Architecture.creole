@@ -1,0 +1,53 @@
+= Introduction =
+Software Architecture is the decomposition of a system into subsystems, and the organization of these subsystems.
+
+== Purpose ==
+
+The main purpose of decomposing the system into subsystems is primarily to deal with complexity: "divide and Conquer": decompose a complex problem into manageable subproblems.
+Ideally, the different subsystems can be developed in parallel, then assembled to produce the final system.
+
+== Design Goals ==
+What is a **good** architecture?
+A good architecture is one that optimzes specific specific //non-functional properties// of the system. 
+
+Modularity -- low coupling of subsystems -- makes the system more //maintainable//. Specific designs can be made to optimize reliability (e.g. having redundant storage) or performance (few layers, and functionality distributed horizontally (layer partitions) across multiple processors.
+
+=Software Architecture Styles =
+An //architectural style// is a named collection of architectural design decisions, an abstraction of recurring composition and interaction patterns between subsystems.
+
+* Layered Models (e.g. OSI Model)
+** Closed: a layered model is closed if each layer only uses the layers immediately above/below
+** Strict: only uses the layers below (and "is used by" layers above)
+** "Virtual Machine" Style: closed +strict
+** Layered Models are modular and help with maintainability: changing one layer only impacts the layer immediately above it.
+
+* Client-server style: 
+** the server doesn't know about the number/ identity of clients
+** the interaction is always initiated by the client(s)
+** Help with maintainability, evolvability: the clients can evolve without any impact on the server
+** Scalability: the server can deal with any number of clients without modification
+
+* REST: REpresentational State Transfer: architectural style created for the WWW:
+** Client-server, stateless, cache, uniform interface, strict layered
+** (R. Fielding, 2001) "emphasizes scalability of component interactions, generality of interfaces, independent deployment of components, and intermediary components to reduce interaction latency, enforce security, and encapsulate legacy systems."
+
+* Pipe and filter: data flow style: : the output of any command (object) can be "piped" directly to the next object.
+** unix commands: ls | grep java | more 
+** Java Streams: InputStream input = new BufferedInputStream( new FileInputStream("input-file.dat"));
+** Simplicity – Allows designer to understand overall input/output behavior of a system in terms of individual filters.
+** Maintenance and reuse: components can be re-combined to produce new functionality (they have a uniform interface).
+= Software Architecture Patterns =
+
+* MVC: Model-View-Controller
+
+{{MVC.png|Alt}}
+* State-Logic-Display (3-tiered layered model)
+
+{{3-tiered.png|Alt}}
+* Sense-Compute-Control: typically for embedded control software applications
+
+{{sense-compute-control.png|Alt}}
+
+
+
+

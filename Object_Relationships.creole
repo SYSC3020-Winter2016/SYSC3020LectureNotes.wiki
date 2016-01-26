@@ -1,0 +1,60 @@
+ Relationships between classes:
+= Association =
+Basic relationship. For software, this basically means that one class keeps a reference to the other class.
+
+May have role and multiplicity. 
+= Part-whole relationship =
+**Composition** or **aggregation**.
+
+Syntax (class diagram):
+
+{{compassoc.gif|Alt}}
+
+Both notions describe the fact that one concept is a "collection" of the other.
+Examples: 
+*  book - chapters (composition)
+* committee - persons (aggregation)
+
+Sometimes difficult to tell apart. Criteria:
+* Is the relationship exclusive ownership? 
+** a chapter is only part of one book: yes 
+** a person can be part of several committees = no)
+* If you delete the whole, do you delete the parts?
+** if the library gets rid of a book, they get rid of all its chapters (yes)
+** if a committe is removed, the persons are still there
+
+Rules of thumb:
+* **non-exclusive** ownership implies aggregation
+* delete the whole-> delete the part implies composition
+
+
+= Generalization =
+Generalization is a general notion that can be used to model real-world objects, and describe the notion that one concept is more general than another. The opposite is specialization.
+
+A good rule to identify a generalization/specialization relationship is to see if the more specialized thing **is a** more general thing: 
+* correct: a poodle is a dog, a savings account is a bank account
+* incorrect: a province is a country ? no.
+
+At the [[Object-oriented design|design]] stage, we can build (software) classes and apply inheritance based on the notion of generalization. However, in this context it has a more formal meaning, and must be used with caution. See [[Inheritance (software)]].
+
+
+== Example (FRIEND) ==
+{{FRIEND-objects.png|a hierarchy of emergency types}}
+a hierarchy of emergency types
+
+
+= Dependency =
+Classes have dependencies when they are not permanently associated but the existence of one affects the existence of the other. Typically, a method from one class calls a method of the other class. This represents a form of coupling.
+
+
+
+
+
+
+
+
+
+
+
+
+

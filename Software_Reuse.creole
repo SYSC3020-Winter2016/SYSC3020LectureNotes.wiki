@@ -1,0 +1,12 @@
+Strong incentives to reuse code or to rely on COTS, e.g., GUI builders providing standard interface objects
+
+Pros:
+* Saves work
+* Possibly more reliable (well known products)
+Cons:
+* Risks: Is it more reliable? Secure (e.g. SSL)?
+* Tech support by vendor? 
+* Licensing issues (open-source...)
+* Not perfectly tailored to need -> cost of adapting it (see [[Adapter Design Pattern|adapter pattern]])
+
+Compare: cost building vs. cost of adapting + risks

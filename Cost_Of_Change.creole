@@ -1,0 +1,3 @@
+The later changes are decided, the more costly they are.
+
+{{impact-of-change.png|img:cost of change}}

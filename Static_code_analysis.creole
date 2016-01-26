@@ -1,0 +1,4 @@
+Static analysis are techniques to verify code without executing it:
+* Code reviews
+* Automated static analysis (e.g. lint, findbugs...)
+* Model Checking/theorem proving: formally prove that the system cannot go into an incorrect state, based on a state machine

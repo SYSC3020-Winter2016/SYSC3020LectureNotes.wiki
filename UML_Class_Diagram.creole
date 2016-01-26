@@ -1,0 +1,33 @@
+**Class** (UML definition): “description of a set of objects that share the same attributes, operations, and relationships" [OMG UML Guide, 1999]
+
+{{class_syntax.png|Alt}}
+
+* Class structure: a **3-part box**.
+
+* **Attributes**: name, type, visibility
+
+* **Operation**: visibility, name, parameter list (name, type, direction), return type
+
+* **[[Object Relationships|Relationships]]** to other classes:
+** Associations
+** Whole/part relationships
+**Generalization
+
+* Association Classes: An association between two classes can include attributes, we then make it an association class.
+Example: students register in a course (association), they receive a grade for the course: the grade can be an attribute of the student-course association.
+{{Associationclass.png|Alt}}
+
+
+Simple example:
+{{simpleclassdiagram1.gif|Alt}}
+
+
+
+
+
+
+
+
+
+
+

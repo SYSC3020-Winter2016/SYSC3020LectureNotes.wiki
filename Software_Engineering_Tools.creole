@@ -1,0 +1,42 @@
+= Project Management Tools =
+
+Software engineering processes must be supported by adequate [[Communication|communication]]. 
+
+* Content Management (Information repository) 
+* Requirements tracing
+* Issue/Bug tracking
+* Metrics tracking
+* Risk tracking
+
+= Modeling Tools =
+
+(languages and formalisms)
+* Dataflow diagrams
+* Entity-Relationship diagrams
+* Finite state machines
+* Petri nets 
+
+Which notation determined by the type of system, familiarity of analysts, organization decisions,[[UML]] combines/adapts many notations into a consistent framework
+
+= Development Tools = 
+
+* IDE
+* Version control systems (ex. Git, SVN)
+** tools to support collaborative work and provide backups
+** all history is saved
+**concurrent modifications prevented/detected
+**changes are tracked and visualized
+* Automatic code generation
+
+= Testing Tools =
+
+* Test Repositories
+* Unit testing frameworks
+* Static code analysis
+
+
+
+
+
+
+

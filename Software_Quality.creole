@@ -1,0 +1,11 @@
+Aspects of Software Quality:
+
+From short term goals to long term goals:
+
+* Usability
+* Efficiency
+* Reliability
+* Maintainability
+* Reusability
+
+There are tradeoffs between these aspects and with cost.

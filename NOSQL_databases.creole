@@ -1,0 +1,33 @@
+
+NOSQL Databases designed to support massive data storage (petabyte+) using an architecture that distributes storage and processing across multiple servers. These can be considered “Internet age” databases that are being used by Amazon, Facebook, Google and the like to address **performance**,  **scalability** and **availability** requirements that cannot be met by traditional relational databases. Due to their contrast in priorities and architecture compared to relational databases, these technologies are loosely referred to as “NoSQL” databases, though an absence of SQL is not a requirement. Rather, NOSQL can be understood to mean "not only SQL".
+
+== Motivation ==
+
+== CAP Theorem ==
+The CAP theorem was proposed in a keynote by Eric Brewer in 2000 on the Principles of Distributed Computing. Basically, the theorem states that you can optimize for only two of three priorities in a distributed database:
+
+  * **Consistency**: This is essentially the same as “atomicity” in ACID transactions. It is the principle that, for example, prevents two customers from both buying the last copy of a book in inventory. Atomicity guarantees that only one user can (a) lock the book object, (b) decrement its inventory count, and (c) add the book item to the user’s shopping cart, all in one transaction.
+  * **Availability**: This means that the database, or more importantly the services that use it, are entirely available. Ensuring availability requires technologies such as replication and parallel processing so that changes in demand can be met while maintaining a minimum response time.
+ * **Partition Tolerance**: In a distributed network, “partitions” form when certain failures occur, such as a network cable being unplugged. This gives rise to conflicts and ambiguities as to where data lives and who has control over it. Partition tolerance is defined as: “No set of failures less than total network failure is allowed to cause the system to respond incorrectly”. 
+
+The significance of the CAP theorem is that applications must understand their priorities carefully and optimize their distributed database solution correspondingly. Amazon, for example, claims that that just an extra one tenth of a second on their response times will cost them 1% in sales. Similarly, Google says they’ve noticed that just a half second increase in latency caused traffic to drop by a fifth. In these cases, availability may be more important than consistency. 
+
+== Elasticity ==
+Elasticity describes databases that can be dynamically expanded. That is, additional servers and/or storage can be added without taking the DBMS software down. 
+
+The elasticity of storage and server resources has given rise to a new database paradigm known as BASE.
+Without question, the acronym BASE was deliberately chosen to contrast to the ACID paradigm:
+  * Basically Available: This means that most data is available most of the time. A failure could cause some data to not be available, but only catastrophic failures cause everything to be down.
+   * Soft state: This means the DB provides a relaxed view of data in terms of consistency. For example, an inventory value may be examined that is not precisely up-to-date. But for ordering purposes, approximations are OK.
+    * Eventually consistent: As data is replicated throughout the system, such as when new storage nodes are added, it is eventually copied to all applicable nodes. But there is no requirement for all nodes to have identical copies of any given data all the time. 
+
+== Data Models ==
+
+* Key-value stores: 
+Key-Values stores are essentially a persistent version of an associative array (e.g. HashMap in java, dictionary  in python). Their simple schema allows them to support massive amounts of data and optimize data insertion and retrieval based on the key. Most NoSQL data models make use of unique keys to optimize data retrieval.
+
+* BigTable databases: named after Google's proprietary implementation, BigTable databases are Tables of data where each row is indexed by a key, and can have a very large number of columns. Different rows can have different column headers (keys). These are like 2-dimensional key-value stores: (keyrow,keycolumn -> value).
+
+* Document databases: Document databases (the best known being CouchDb and MongoDB) implement a schema-less database, where documents are sets of key-value pairs, and each document also has a key. Values can also refer to other documents, creating a graph of data.
+
+* Graph Databases: These are designed to store data that can be best represented by a graph abstraction: nodes and edges. Often, nodes and/or edges can be described by key-value pairs. These are optimzed to process graph queries, in particular graph traversal queries: e.g. finding nodes in the graph related by a path of arbitrary length.

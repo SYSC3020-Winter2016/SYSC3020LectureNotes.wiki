@@ -1,0 +1,14 @@
+A UML State diagram describes the complex behavior of a system or a class, as a set of states that the system/class may be in, and the possible transitions between these states.
+
+
+{{state-diagram-syntax.png|Alt}}
+
+The transitions are labeled with the events/conditions that trigger the change.
+The state may change when a condition becomes true, when an event occurs, or both (i.e. if the event occurs and the conditions are also true).
+
+A state diagram is complete if it shows every possible state that an object may be in. 
+Therefore, it also serves as a class invariant for the corresponding class.
+
+Example: the state diagram for a java Thread object.
+{{thread-states.png|Alt}}
+

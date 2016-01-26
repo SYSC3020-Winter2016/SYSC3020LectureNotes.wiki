@@ -1,0 +1,49 @@
+Software Engineering projects often involve large teams, often in different locations (different buildings, cities, continents...).
+
+Communication is essential with the client but also within the software engineering team.
+
+= Communication Modes =
+
+May be scheduled (e.g. reviews) or event-driven (e.g. a bug report).
+
+* Problem definition: a meeting to define requirements
+* Client reviews: validation of requirements/changes by the client
+* Project reviews: Internal communication to assess the status of the project
+* Inspections: Peer review of design, code, etc.
+* Brainstorming sessions: to generate and evaluate solutions to a problem
+* Releases: make a work product available (specifications document, implementation version...)
+* Postmortem reviews: discuss a project after it's over, to record lessons learned
+* Requests for clarification: communication to resolve an ambiguity
+* Requests for change: an issue is reported, regarding an incorrect specification, a bug, a missing feature, etc. requiring a correction (change). 
+* Issue resolution: announcing the resolution of an issue reported via a request for change. 
+
+= Mechanisms of communication =
+
+May be synchronous (require the sender and receiveer of information to be activea t the same time (e.g. a phone call) or asynchronous (the information can be received at an arbitrary time after it was sent (e.g. an email or fax).
+
+Synchronous:
+* Hallway conversations: random conversations where communication may occur: the problem is that decisions may not be recorded
+* Meetings (face to face, phone, video...): Meetings are usually planned with a set agenda, and discussions are often open but modreated by a primary facilitator. Outcomes should be recorded in [[Template for meeting minutes|meeting minutes]].
+* Reviews: A kind of meetings where specific work products are evaluated and discussed. They are often preceded by a release and include a formal presentation.
+* Questionnaires / structured interviews: A kind of meeting where a set of questions is prepared ahead of time to extract specific information (e.g. requirements or post-mortem review)
+
+Asynchronous:
+* email: the basic communication mechanism nowadays. Good for specific question-answers (e.g. clarifications) that can be traced but do not require everyone to be informed. The difficulty is to strike a balance between poor communication and overload. Due to overload, there is high potential for information being lost.
+* snail mail / paper delivery: reports can be delivered by mail or courier. 
+* project web site/ online repository: a place to maintain "public" information of the project, to access deliverables, etc. Usually takes the form of specific CMS (e.g. Sharepoint, Drupal, wikis...) where information is organized in a systematic way.
+
+
+= Formatting reports =
+
+Reports are not free-form. Different organizations use different templates, but most include the following essential information:
+
+* Cover page
+** Name of the project/product
+** Date
+** Version number
+** Author(s)
+** Responsibilities of every author
+** Key changes since last version
+* Introduction: purpose of the document, scope
+* **Main contents**
+* Glossary: explain technical terms, anything the reader is likely to be unfamiliar with

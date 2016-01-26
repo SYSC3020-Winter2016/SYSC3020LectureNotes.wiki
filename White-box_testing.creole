@@ -1,0 +1,42 @@
+= Introduction =
+White Box Testing are tests that are run an application with the knowledge of the internal working of the code base.
+
+White-box testers have access to the system code and design 
+They can:
+* run a debugger
+* generate a trace
+* inject new code to see what happens 
+
+=Code coverage = 
+The main goal of White Box Testing is to exercise as much as possible of the code base.
+For example, every class and method should be tested: 100% method coverage is desirable.
+
+However, within a method, every possible path through the code may not be tested: in small systems, 100% coverage can be a reasonable expectation, but in larger systems, 80% or so is a reasonable testing figure. For very large systems (10M lines of code or more), 50% statement coverage is likely to be a maximum.
+
+== Flow Graphs ==
+
+Simple algorithms can be represented as flow graphs:
+{{FlowGraph.png|Alt}}
+
+Each branch in the code (such as if and while statements) creates a node in the graph.
+
+The testing strategy has to reach a targeted coverage of statements and branches; the objective can be to:
+* cover all possible paths (often infeasible)
+* cover all possible edges (most efficient)
+* cover all possible nodes (simpler)
+
+= Risk Analysis =
+
+In very large systems, testing every possible path in the code is usually infeasible (too costly).
+This implies that choices must be made in order to focus testing on the most //important// paths, in order to **minimize the risks** associated with bugs that we might not find.
+
+The risk factors associated with a path through the code are:
+* how frequently this path will be executed
+* how serious the consequences of the code malfunctioning
+
+{{RiskConsequencesFrequency.png|Alt}}
+
+
+[credit: much material taken from Pr. T. Lethbridge, U of Ottawa, some from Pr. Peled, Bar Ilan University]
+
+

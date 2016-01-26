@@ -1,0 +1,11 @@
+A use case captures a contract between the stakeholders of a system about the system behaviour.
+
+What the actor sends to the system and expects in return
+
+What the system guarantees, expects from the actor 
+
+A use case describes the system’s behaviour under various conditions as the system responds to a request from one of the stakeholders, called the primary actor.
+
+The primary actor has a **goal** with the software system.
+
+Different behaviours (i.e., scenarios) can unfold. The suse case description should include descriptions of what may go wrong (exceptions...).

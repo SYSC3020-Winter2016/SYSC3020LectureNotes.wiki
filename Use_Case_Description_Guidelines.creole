@@ -1,0 +1,62 @@
+Here we discuss how to write a Use Case. 
+
+Use Cases are then collected in the [[Software Requirements Document]].
+
+= Steps in Formulating a Use Case = 
+
+# First name the use case
+# Then  find the actors
+** Generalize the concrete names (“Bob”) to participating actors (“Field officer”)
+# Then concentrate on the flow of events
+# Identify Pre and post conditions, exceptions
+# Identify and write down any quality ([[Non-Functional Requirements|NF]]) requirement
+
+== Example ==
+ (from [[FRIEND]] system)
+
+* Use case name: ReportEmergency\t
+* Participating Actors: ReportEmergency
+** Field Officer (Initiator)
+** Dispatcher \t
+* Flow of Events: 
+## The FieldOfficer activates the “Report Emergency” function on her terminal. 
+## FRIEND responds by presenting a form to the officer.
+## The FieldOfficer fills the form, by selecting the emergency level, type, location, and brief description of the situation. The ## FieldOfficer also describes possible responses to the emergency situation. Once the form is completed, the FieldOfficer submits the form
+## FRIEND receives the form and notifies the Dispatcher.
+## The Dispatcher reviews the submitted information and creates an incident in the database by invoking the OpenIncident use case. The Dispatcher acknowledges the emergency report and selects a response.
+
+* Precondition: 
+**The FieldOfficer is logged into FRIEND
+* Post-condition: 
+** The FieldOfficer has received an acknowledgement and the selected response from the Dispatcher, OR
+The FieldOfficer has received an explanation indicating why the transaction could not be processed
+
+* Exceptions:
+** The FieldOfficer is notified immediately if the connection between her terminal and the central is lost.
+** The Dispatcher is notified immediately if the connection between any logged in FieldOfficer and the central is lost.
+
+* Non-functional requirements:
+** The FieldOfficer’s report is acknowledged within 30 seconds. 
+** The selected response arrives no later than 2 minutes after it is sent by the Dispatcher.
+
+= Writing Guidelines =
+
+* Use cases should be named with verb phrases. The name of the use case should indicate what the user is trying to accomplish (e.g., //ReportEmergency//, //OpenIncident//).
+
+* Actors should be named with noun phrases (e.g., //FieldOfficer//, //Dispatcher//, //Victim//).
+
+* The boundary of the system should be clear: Steps accomplished by the actor and steps accomplished by the system should be distinguished.
+
+* Use case steps in the flow of events should be phrased in the active voice. This makes it explicit who accomplished the step.
+
+* The causal relationship between successive steps should be clear.
+
+* A use case should describe a complete user transaction (e.g., the ReportEmergency use case describes all the steps between initiating the emergency reporting and receiving an acknowledgement).
+
+* Exceptions and alternative flows should be described separately.
+
+* A use case should **not** describe the user interface of the system. This takes away the focus from the actual steps accomplished by the user and is better addressed with visual mockups (e.g., the ReportEmergency only refers to the “Report Emergency” function, not the menu, the button, nor the actual command that corresponds to this function).
+
+* A use case should not exceed two or three pages in length. Otherwise, use include and extends relationships to decompose it in smaller use cases.
+
+

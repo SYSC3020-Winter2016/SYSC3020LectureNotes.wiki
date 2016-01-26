@@ -1,0 +1,63 @@
+FRIEND: First Responder Interactive Emergency Navigational Database
+
+This is a system developed at Carnegie Mellon University in 1992-1994, and used as an example in the textbook.
+Its design is discussed in an academic paper:
+Bernd Bruegge, Kevin O'Toole, and David Rothenberger. "Design Considerations for an Accident Management System." CoopIS. 1994. (available in the 'files' rubric of the socialwiki)
+
+= Actors =
+* FieldOfficer
+* Dispatcher
+
+
+= A scenario : Warehouse on Fire =
+
+== Summary==
+ A fire is detected in a warehouse; two field officers arrive at the scene and request resources.
+==Description ==
+#Bob, driving down main street in his patrol car notices smoke coming out of a warehouse. His partner, Alice, reports the emergency from her car.
+#Alice enters the address of the building, a brief description of its location (i.e., north west corner), and an emergency level. In addition to a fire unit, she requests several paramedic units on the scene given that the area appears to be relatively busy. She confirms her input and waits for an acknowledgment.
+#John, the Dispatcher, is alerted to the emergency by a beep of his workstation. He reviews the information submitted by Alice and acknowledges the report. He allocates a fire unit and two paramedic units to the Incident site and sends their estimated arrival time (ETA) to Alice.
+#Alice receives the acknowledgment and the ETA.
+
+= ReportEmergency Use Case =
+
+==Flow of Events==
+#FieldOfficer activates the “Report Emergency” function of terminal
+#FRIEND responds by presenting a form to the officer, including location, incident description, resource request and hazardous material fields.
+#FieldOfficer completes form by specifying minimally the emergency type and description fields. May also describe possible responses to the emergency situation and request specific resources. Once form is completed, FieldOfficer submits the form.
+#FRIEND receives form and notifies Dispatcher
+#Dispatcher reviews submitted information and creates an Incident in the database by invoking the OpenIncident use case. All information contained in form is automatically included in the Incident.  Dispatcher selects a response by allocating resources to the Incident (with AllocateResources use case) and acknowledges the emergency report with a short message to FieldOfficer
+#FRIEND displays acknowledgement and selected response to FieldOfficer.
+
+= Data Dictionary / Glossary for ReportEmergency Use Case =
+//N.B.// Note the explicit cross-references of objects
+== Entity objects ==
+* Dispatcher: Police officer who manages //Incidents//
+ …
+* EmergencyReport: Initial report about an Incident from a //FieldOfficer// to a //Dispatcher//. 
+* FieldOfficer: Police or fire officer on Duty. 
+* Incident: Situation requiring attention from a //FieldOfficer//
+
+An example hierarchy of Emergency Situations (Generalization relationship)
+{{FRIEND-objects.png|Alt}}
+== Boundary Objects ==
+* AcknowledgementNotice:  Notice used for displaying the //Dispatcher//’s acknowledgement to the //FieldOfficer//
+* DispatcherStation: Computer used by the //Dispatcher//
+* FieldOfficerStation: Mobile Computer used by the //Dispatcher//
+* IncidentForm: Form used for the creation of //Incidents//, presented to //Dispatcher// on //DispatcherStation// when //EmergencyReport// is received.
+** Not mentioned in the use case description, but dispatcher needs an interface to view  an emergency report
+* EmergencyReportForm: Form used for input of the ReportEmergency, presented to FieldOfficer on the FieldOfficerStation.
+
+== Control Objects ==
+
+*ReportEmergencyControl: Manages the report emergency reporting function on the //FieldOfficerStation//. The object is created when the //FieldOfficer// selects the “report Emergency” button. 
+
+*ManageEmergencyControl: Manages the report emergency reporting function on the //DispatcherStation//. This object is created when an //EmergencyReport// is received. 
+
+= Sequence Diagram for ReportEmergency =
+
+{{FRIEND - ReportEmergency UC - sequence diagram .png|Alt}}
+
+Flow of events: ReportEmergencyControl creates an EmergencyReportForm (boundary object) and presents it to the Fieldofficer. After submission of the form, this object then collects the information from the form, creates an EmergencyReport, and forwards it to Dispatcher. Waits for an ack from the DispatcherStation. When received creates an acknowledgmentNotice and displays it to the FieldOfficer. 
+
+The decision to model the control flow of the ReportEmergency use case with two control objects stems from the knowledge that the FieldOfficerStation and the DispatcherStation are actually two subsystems communicating through an asynchronous link (wireless). Though this is related to architectural design, this is a constraint that is not avoidable and is therefore know early on. 
