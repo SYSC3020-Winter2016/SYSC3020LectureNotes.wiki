@@ -17,9 +17,7 @@ Unified Modeling Language (UML)
 The main types of diagram that we will use are:
 
 * [[Use Case Diagram]]
-* [[UML State Diagram|State Diagram]]
-* [[UML Class Diagram|Class Diagram]]
-* [[UML Sequence Diagram|Sequence Diagram]]
-
-
+* [[Statechart Diagram]]
+* [[Class Diagram]]
+* [[Sequence Diagram]]
 

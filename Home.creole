@@ -42,8 +42,8 @@ In practice, elicitation and analysis are done jointly. However, the elicitation
 
 == Use Cases ==
 
-One functional specification of a software system is usually described as a [[Use Case]]. A combination of use cases describe the whole of the software system's functional specification.
-The use cases and their relationships are summarized in a [[UML Use Case Diagram|Use Case Diagram ]], and use case descriptions follow set [[guidelines|Use Case Description Guidelines]].
+One functional specification of a software system is usually described as a [[Use Case|Use Case Model]]. A combination of use cases describe the whole of the software system's functional specification.
+The use cases and their relationships are summarized in a [[Use Case Diagram|UML]], and use case descriptions follow set [[guidelines|Use Case Description Guidelines]].
 
 = Object-oriented Analysis =
 
