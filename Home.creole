@@ -56,9 +56,9 @@ Formalizing the [[requirements]] into a model forces the developer (or analyst) 
 == Objects and Associations ==
 
 * The Object Model is a model of the problem domain, describing the concepts of the domain and their relationships
-* Relationships between concepts are described by [[Associations|associations]], which include simple association, composition, generalization
-* The object model is represented in by a [[UML| UML class diagram]]
-* The main heuristics to identify the relevant classes and associations are based on [[Text Analysis Methods |text analysis]] (Abbott).
+* Relationships between concepts are described by [[associations|Associations]], which include simple association, composition, generalization
+* The object model is represented in by a [[UML class diagram |UML]]
+* The main heuristics to identify the relevant classes and associations are based on [[text analysis|Text Analysis Methods]] (Abbott).
 
 == Dynamic Model ==
 
@@ -78,10 +78,10 @@ Formalizing the [[requirements]] into a model forces the developer (or analyst) 
 
 Complex systems must be decomposed into subsystems:
 * Reduce complexity by separating concerns
-** The [[System Architecture|system architecture]] refers to this decomposition and the relationships between the subsystems.
-** In a modular system, the subsystems should be [[Coupling and Cohesion|decoupled]] (from each other) and highly [[Coupling and Cohesion|cohesive]] (internally).
-* [[Version Control|Allow multiple teams to work concurrently]]
-* [[Software Reuse|Reuse existing components]]
+** The [[system architecture| System Architecture]] refers to this decomposition and the relationships between the subsystems.
+** In a modular system, the subsystems should be [[decoupled| Coupling and Cohesion]] (from each other) and highly [[cohesive|Coupling and Cohesion]] (internally).
+* [[Allow multiple teams to work concurrently|Version Control]]
+* [[Reuse existing components|Software Reuse]]
 
 
 
