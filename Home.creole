@@ -64,13 +64,13 @@ Formalizing the [[requirements]] into a model forces the developer (or analyst) 
 
 * Once objects have been specified, complex behavior (use cases or parts of use cases) can be specified using dynamic models, in particular finite state machines
 * In [[UML]], these translate as statechart diagrams.
-* The interaction between objects can also be represented by [[UML| UML sequence diagrams]].
+* The interaction between objects can also be represented by [[UML sequence diagrams|UML]].
 
 == Entity, Boundary, and Control Objects ==
 
-* The concepts in the object model can be divided between [[Entity, Boundary, Control|entity, control, and control objects]]
+* The concepts in the object model can be divided between [[entity, boundary, and control objects|Entity, Boundary, Control]]
 * This [[taxonomy]] provides a method to design the system from the object model. [Method by Ivar Jacobson].
-* Objects of each type can be identified using [[Entity, Boundary, Control|heuristics]] based on the text of the requirements description.
+* Objects of each type can be identified using [[heuristics | Entity, Boundary, Control]] based on the text of the requirements description.
  
 = System Design =
 
