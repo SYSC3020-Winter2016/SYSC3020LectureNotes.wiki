@@ -1,0 +1,43 @@
+The requirements analysis consists of identifying three models fo the system:
+* Functional Model (Use Cases)
+* Object Model: the objects in the problem domain, and their relationships. The object model can be formalized in a UML class diagram.
+* Dynamic Model: the behavior of the objects, i.e. the interaction of multiple objects (formalized by UML sequence diagrams), or the complex behaviors of individual objects (formalized as finite state machines and UML statechart diagrams).
+
+We describe here the object-oriented methodology of analysis. It is not the only possible methodology.
+The OO methodology consists in modeling the objects of the problem domain and their interactions. The advantage of this model is that it tends to be more stable that solution models (e.g. data and processes).
+
+= Static Model =
+
+The static model of a system will be a model of the objects in the application domain (the problem domain).
+It will be formalized as a [[UML Class Diagram|class diagram]]. In addition, a data dictionary lists the classes and provides a brief description of each concept. The data dictionary serves as a glossary, the "official" definition of the concepts across the project.
+
+Steps during object modeling
+#Identify the classes
+#Find the attributes
+#Find the methods
+#Find the [[Object Relationships|associations]] between classes:
+** simple asociation
+** part-whole relationship
+** generalization
+** dependency
+#Review (iterate, iterate, iterate)
+
+Note: The order of these steps secondary, it's only a heuristic. Iteration is important.
+
+The static model will be refined when devising dynamic models
+
+
+= Taxonomy: Entity, Control, Boundary Objects =
+
+In this course we will use the taxonomy of [[Entity, Boundary, Control|Entity/Boundary/Control Objects]]. It is a methodology to model the objects of the domain, intended to produce models that are more resilient to change.
+
+== Definitions ==
+* Entity Class/Object: Represent the persistent information tracked by the system (Application domain objects, 
+“Business objects”)
+* Boundary Class/Object: Represent the interaction between the actors and the system: user interface object, device interface object, system interface object
+* Control Class/Object: Represent the control tasks performed by the system, contains the logic and determines the order of object interactions
+
+
+= Finite State Machines =
+
+
