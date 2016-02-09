@@ -56,7 +56,7 @@ Formalizing the [[requirements]] into a model forces the developer (or analyst) 
 == Objects and Associations ==
 
 * The Object Model is a model of the problem domain, describing the concepts of the domain and their relationships
-* Relationships between concepts are described by [[associations|Associations]], which include simple association, composition, generalization
+* Relationships between concepts are described by [[associations|Object Relationships]], which include simple association, composition, generalization.
 * The object model is represented in by a [[UML class diagram |UML]]
 * The main heuristics to identify the relevant classes and associations are based on [[text analysis|Text Analysis Methods]] (Abbott).
 
