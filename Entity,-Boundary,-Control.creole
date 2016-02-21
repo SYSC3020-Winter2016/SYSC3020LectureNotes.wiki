@@ -15,10 +15,10 @@ Objects that interface with system actors (e.g. a user or external service). Win
 Objects that mediate between boundaries and entities. These serve as the glue between boundary elements and entity elements, implementing the logic required to manage the various elements and their interactions. It is important to understand that you may decide to implement controllers within your design as something other than objects – many controllers are simple enough to be implemented as a method of an entity or boundary class for example.
 
 = Communication between these classes allowed ==
-         Entity    Boundary   Control
-Entity     X                     X
-Boundary                         X
-Control    X          X          X
+|         |Entity    |Boundary   |Control
+|Entity   |  X       |           |  X
+|Boundary  |          |           |  X
+|Control   |  X       |  X        |  X
 
 = Heuristics = 
 
